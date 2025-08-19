@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "qris-dinamis": "^1.0.2"
+  },
+  "scripts": {
+    "start": "node api-server.js",
+    "dev": "nodemon api-server.js",
+    "qr": "node qr.js"
+  }
+}
