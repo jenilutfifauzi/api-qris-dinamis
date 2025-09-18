@@ -107,7 +107,7 @@ node api-server.js
 
 #### Endpoint API
 
-Server akan berjalan di `http://localhost:3000` dengan endpoint sebagai berikut:
+Server akan berjalan secara default di `http://localhost:3000` dengan endpoint sebagai berikut:
 
 1. **Halaman Utama & Dokumentasi**
    - Endpoint: `GET /`
